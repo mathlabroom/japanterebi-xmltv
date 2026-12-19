@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?><tv date="20261219">
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
+<programme start="20261218150000 +0000" stop="20261218152900 +0000" channel="NHKWorldPremium.jp"><title lang="ja">未定</title></programme>
 <programme start="20261218152900 +0000" stop="20261218153000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ワールドウェザー</title></programme>
 <programme start="20261218153000 +0000" stop="20261218161300 +0000" channel="NHKWorldPremium.jp"><title lang="ja">【特選！時代劇】あきない世傳　金と銀3</title><sub-title lang="ja">（3）「藍染めの花火」</sub-title></programme>
 <programme start="20261218161300 +0000" stop="20261218161500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ミニ番組</title></programme>
@@ -67,6 +68,7 @@
 <programme start="20261219135500 +0000" stop="20261219140000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">ニュース・気象情報</title></programme>
 <programme start="20261219140000 +0000" stop="20261219143000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">レギュラー番組への道</title><sub-title lang="ja">X年後、空想してみました。</sub-title></programme>
 <programme start="20261219143000 +0000" stop="20261219160000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">【連続テレビ小説】虎に翼</title><sub-title lang="ja">スピンオフ「山田轟法律事務所」完全版</sub-title></programme>
+<programme start="20261218150000 +0000" stop="20261218152900 +0000" channel="NHKWorldPremium.jp"><title lang="en">TBA</title></programme>
 <programme start="20261218152900 +0000" stop="20261218153000 +0000" channel="NHKWorldPremium.jp"><title lang="en">World Weather</title></programme>
 <programme start="20261218153000 +0000" stop="20261218161300 +0000" channel="NHKWorldPremium.jp"><title lang="en">Samurai Drama Selections &quot;The Way of Commerce: Gold and Silver 3&quot;</title><sub-title lang="en">Ep. 3</sub-title></programme>
 <programme start="20261218161300 +0000" stop="20261218161500 +0000" channel="NHKWorldPremium.jp"><title lang="en">Mini Program</title></programme>
