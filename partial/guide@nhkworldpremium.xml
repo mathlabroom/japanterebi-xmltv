@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" ?><tv date="20261221">
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
 <channel id="NHKWorldPremium.jp"><display-name>NHK World Premium</display-name><icon src="https://i.imgur.com/4ESi2La.png"/><url>https://nhkworldpremium.com</url></channel>
+<programme start="20261220150000 +0000" stop="20261220153400 +0000" channel="NHKWorldPremium.jp"><title lang="en">TBA</title></programme>
 <programme start="20261220153400 +0000" stop="20261220154500 +0000" channel="NHKWorldPremium.jp"><title lang="en">Natural Grandeur of the East Mini</title></programme>
 <programme start="20261220154500 +0000" stop="20261220174500 +0000" channel="NHKWorldPremium.jp"><title lang="en">All Japan Tennis Championships</title><sub-title lang="en">&quot;Men&apos;s Singles Final&quot; (End time subject to change.)</sub-title></programme>
 <programme start="20261220174500 +0000" stop="20261220180000 +0000" channel="NHKWorldPremium.jp"><title lang="en">Magnificent Sight!--Mountain Lodges in Europe</title></programme>
@@ -61,6 +62,7 @@
 <programme start="20261221143000 +0000" stop="20261221144000 +0000" channel="NHKWorldPremium.jp"><title lang="en">News Commentary</title></programme>
 <programme start="20261221144000 +0000" stop="20261221144500 +0000" channel="NHKWorldPremium.jp"><title lang="en">News &amp; Weather</title></programme>
 <programme start="20261221144500 +0000" stop="20261221152900 +0000" channel="NHKWorldPremium.jp"><title lang="en">International News Report 2026</title></programme>
+<programme start="20261220150000 +0000" stop="20261220153400 +0000" channel="NHKWorldPremium.jp"><title lang="ja">未定</title></programme>
 <programme start="20261220153400 +0000" stop="20261220154500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">さわやか自然百景10min.</title></programme>
 <programme start="20261220154500 +0000" stop="20261220174500 +0000" channel="NHKWorldPremium.jp"><title lang="ja">テニス2026</title><sub-title lang="ja">第101回全日本テニス選手権　男子シングルス決勝（延伸の場合あり）</sub-title></programme>
 <programme start="20261220174500 +0000" stop="20261220180000 +0000" channel="NHKWorldPremium.jp"><title lang="ja">絶景！ヨーロッパの山小屋めぐり</title></programme>
