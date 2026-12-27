@@ -47,8 +47,9 @@
 <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京ＢＡＹクルーズ</desc></programme>
 <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">夜の首都高</desc></programme>
 <programme start="20261227160000 +0000" stop="20261227163500 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">散歩の風景 墨田・台東・日本橋・東京ＢＡＹ</desc></programme>
-<programme start="20261227163500 +0000" stop="20261227173500 +0000" channel="TokyoMX2.jp"><title lang="ja">エピソード　コードギルド</title><desc lang="ja"/></programme>
+<programme start="20261227163500 +0000" stop="20261227173500 +0000" channel="TokyoMX2.jp"><title lang="ja">エピソード コードギルド</title><desc lang="ja"/></programme>
 <programme start="20261227173500 +0000" stop="20261227180500 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">玉川上水編</desc></programme>
+<programme start="20261227180500 +0000" stop="20261227190000 +0000" channel="TokyoMX2.jp"><title lang="ja">放送休止中</title></programme>
 <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">にゃんタレＭｏｖｉｅ</desc></programme>
 <programme start="20261226200000 +0000" stop="20261226203000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
 <programme start="20261226203000 +0000" stop="20261226210000 +0000" channel="TokyoMX1.jp"><title lang="ja">お買い物情報</title><desc lang="ja"/></programme>
@@ -81,16 +82,16 @@
 <programme start="20261227085500 +0000" stop="20261227090000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＴＯＫＹＯ ＭＸ ＮＥＷＳ</title><desc lang="ja">東京の様々なニュースをお伝えします。</desc></programme>
 <programme start="20261227090000 +0000" stop="20261227113100 +0000" channel="TokyoMX1.jp"><title lang="ja">【新】『スピリットサークル』～年末スペシャル～</title><desc lang="ja">＃１／＃２／＃３／＃４／＃５／＃６／＃７</desc></programme>
 <programme start="20261227113100 +0000" stop="20261227120000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="TokyoMX1.jp"><title lang="ja">東京大賞典２０２６　直前予想スペシャル</title><desc lang="ja">２９日大井競馬場で行われる東京大賞典を徹底展望。トップホースが集う２０２６年を締めくくる大一番。出演者の予想はどうなる!?お楽しみに！</desc></programme>
+<programme start="20261227120000 +0000" stop="20261227123000 +0000" channel="TokyoMX1.jp"><title lang="ja">東京大賞典２０２６ 直前予想スペシャル</title><desc lang="ja">２９日大井競馬場で行われる東京大賞典を徹底展望。トップホースが集う２０２６年を締めくくる大一番。出演者の予想はどうなる!?お楽しみに！</desc></programme>
 <programme start="20261227123000 +0000" stop="20261227130000 +0000" channel="TokyoMX1.jp"><title lang="ja">目覚めたら最強装備と宇宙船持ちだったので一戸建て目指して傭兵として自由に生きた【終】</title><desc lang="ja">＃１３「決着」</desc></programme>
-<programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="TokyoMX1.jp"><title lang="ja">おじさんはカワイイものがお好き。　＃１「小路課長とカワイイもの」【再】</title><desc lang="ja"/></programme>
-<programme start="20261227133000 +0000" stop="20261227143000 +0000" channel="TokyoMX1.jp"><title lang="ja">魔法の姉妹ルルットリリィ　近くて遠いふたりの距離【再】</title><desc lang="ja">第１話～第１２話までの第１クールを、風＆流、姉妹の物語を中心に再構成した総集編！</desc></programme>
-<programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＢＥＨＩＮＤ　ＴＨＥ　ＬＩＧＨＴ　～チェン・リッキーの今とその先へ～</title><desc lang="ja">チェン・リッキーの舞台裏に密着し、知られざる素顔に迫る！ステージの輝きと等身大の姿から描く、彼の今とその先へ。</desc></programme>
+<programme start="20261227130000 +0000" stop="20261227133000 +0000" channel="TokyoMX1.jp"><title lang="ja">おじさんはカワイイものがお好き。 ＃１「小路課長とカワイイもの」【再】</title><desc lang="ja"/></programme>
+<programme start="20261227133000 +0000" stop="20261227143000 +0000" channel="TokyoMX1.jp"><title lang="ja">魔法の姉妹ルルットリリィ 近くて遠いふたりの距離【再】</title><desc lang="ja">第１話～第１２話までの第１クールを、風＆流、姉妹の物語を中心に再構成した総集編！</desc></programme>
+<programme start="20261227143000 +0000" stop="20261227150000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＢＥＨＩＮＤ ＴＨＥ ＬＩＧＨＴ ～チェン・リッキーの今とその先へ～</title><desc lang="ja">チェン・リッキーの舞台裏に密着し、知られざる素顔に迫る！ステージの輝きと等身大の姿から描く、彼の今とその先へ。</desc></programme>
 <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
 <programme start="20261227153000 +0000" stop="20261227160000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261227160000 +0000" stop="20261227160500 +0000" channel="TokyoMX1.jp"><title lang="ja">悶えてよ、アダムくん　＃１「同情するなら悶えてよ」【再】</title><desc lang="ja"/></programme>
-<programme start="20261227160500 +0000" stop="20261227162000 +0000" channel="TokyoMX1.jp"><title lang="ja">師走の僧侶枠セレクション　第一部</title><desc lang="ja">『僧侶と交わる色欲の夜に…』『悶えてよ、アダムくん』『ギルティホール』</desc></programme>
-<programme start="20261227162000 +0000" stop="20261227163500 +0000" channel="TokyoMX1.jp"><title lang="ja">師走の僧侶枠セレクション　第二部</title><desc lang="ja">『しーくれっとみっしょん～潜入捜査官は絶対に負けない！～』『しょうたいむ！～歌のお姉さんだってしたい』</desc></programme>
+<programme start="20261227160000 +0000" stop="20261227160500 +0000" channel="TokyoMX1.jp"><title lang="ja">悶えてよ、アダムくん ＃１「同情するなら悶えてよ」【再】</title><desc lang="ja"/></programme>
+<programme start="20261227160500 +0000" stop="20261227162000 +0000" channel="TokyoMX1.jp"><title lang="ja">師走の僧侶枠セレクション 第一部</title><desc lang="ja">『僧侶と交わる色欲の夜に…』『悶えてよ、アダムくん』『ギルティホール』</desc></programme>
+<programme start="20261227162000 +0000" stop="20261227163500 +0000" channel="TokyoMX1.jp"><title lang="ja">師走の僧侶枠セレクション 第二部</title><desc lang="ja">『しーくれっとみっしょん～潜入捜査官は絶対に負けない！～』『しょうたいむ！～歌のお姉さんだってしたい』</desc></programme>
 <programme start="20261227163500 +0000" stop="20261227170500 +0000" channel="TokyoMX1.jp"><title lang="ja">ええじゃないか！！</title><desc lang="ja"/></programme>
 <programme start="20261227170500 +0000" stop="20261227173500 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
 <programme start="20261227173500 +0000" stop="20261227180500 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
