@@ -23,7 +23,7 @@
 <programme start="20261229123000 +0000" stop="20261229130000 +0000" channel="TokyoMX2.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
 <programme start="20261229130000 +0000" stop="20261229140000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">【改】ミュージアムクルーズ</desc></programme>
 <programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">浪漫点描 散歩の風景 初夏２</desc></programme>
-<programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｔｏｋｙｏ　Ｐｈｏｔｏ　Ｌｉｂｒａｒｙ</title><desc lang="ja">緑と影のコントラスト、武蔵境</desc></programme>
+<programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="TokyoMX2.jp"><title lang="ja">Ｔｏｋｙｏ Ｐｈｏｔｏ Ｌｉｂｒａｒｙ</title><desc lang="ja">緑と影のコントラスト、武蔵境</desc></programme>
 <programme start="20261229150000 +0000" stop="20261229160000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">ブリキの時間箱②</desc></programme>
 <programme start="20261229160000 +0000" stop="20261229170000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">あきる野編</desc></programme>
 <programme start="20261229170000 +0000" stop="20261229180000 +0000" channel="TokyoMX2.jp"><title lang="ja">ヒーリングタイム＆ヘッドラインニュース</title><desc lang="ja">東京ＢＡＹクルーズ</desc></programme>
@@ -65,18 +65,18 @@
 <programme start="20261229125400 +0000" stop="20261229130000 +0000" channel="TokyoMX1.jp"><title lang="ja">ハッピーナッチョイ！</title><desc lang="ja">「コロナが明けたら、出掛けよう、誰かに会いに行こう」のメッセージを込めたミニアニメ！作品を通じてコロナ禍の子どもたちを応援します！</desc></programme>
 <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="TokyoMX1.jp"><title lang="ja">ずんパラ投稿祭ふぉ～すっ・～ニコニコ動画をＴＶで放送しちゃうのだ</title><desc lang="ja">ニコニコ動画の投稿作品が地上波アニメに！プロ顔負けの投稿アニメに、プロ声優が本気でアフレコ。東北ずん子・ずんだもんプロジェクト、４年目の年末恒例企画。</desc></programme>
 <programme start="20261229133000 +0000" stop="20261229140000 +0000" channel="TokyoMX1.jp"><title lang="ja">機動戦士ガンダム 水星の魔女 ＃２４「目一杯の祝福を君に」【再】【終】</title><desc lang="ja"/></programme>
-<programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="TokyoMX1.jp"><title lang="ja">Ｂａｔｔｌｅ　Ｓｐｉｒｉｔｓ　［Ｒｅ］　絶界の空　＃１２【終】</title><desc lang="ja">その選択が 世界を開く</desc></programme>
+<programme start="20261229140000 +0000" stop="20261229143000 +0000" channel="TokyoMX1.jp"><title lang="ja">Ｂａｔｔｌｅ Ｓｐｉｒｉｔｓ ［Ｒｅ］ 絶界の空 ＃１２【終】</title><desc lang="ja">その選択が 世界を開く</desc></programme>
 <programme start="20261229143000 +0000" stop="20261229150000 +0000" channel="TokyoMX1.jp"><title lang="ja">「幻想水滸伝」年末特別番組</title><desc lang="ja">アニメ「幻想水滸伝」やモバイルゲーム『幻想水滸伝 ＳＴＡＲ ＬＥＡＰ』、舞台から豪華キャストが登場！第１２話までの振り返りやゲームプレイ、シリーズ最新情報をお届け！</desc></programme>
 <programme start="20261229150000 +0000" stop="20261229153000 +0000" channel="TokyoMX1.jp"><title lang="ja">小峠英二のなんて美だ！</title><desc lang="ja">初心者でもアートについて簡単に学べる“日本一敷居の低いアートバラエティ番組”小峠英二＆アートディレクター・中谷日出＆乃木坂４６・池田瑛紗と共にアートを学ぼう！</desc></programme>
 <programme start="20261229153000 +0000" stop="20261229160000 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261229160000 +0000" stop="20261229160500 +0000" channel="TokyoMX1.jp"><title lang="ja">よあそびぐらしっ！　＃１「今夜は帰ってこないで！」【再】</title><desc lang="ja"/></programme>
-<programme start="20261229160500 +0000" stop="20261229163500 +0000" channel="TokyoMX1.jp"><title lang="ja">真・侍伝　ＹＡＩＢＡ　＃２１「富士山頂でまつ」</title><desc lang="ja">「雷神剣」と「風神剣」ーー古来より天地を揺るがしてきた魔剣が今再び目覚め、真の物語が幕を開けるーー</desc></programme>
+<programme start="20261229160000 +0000" stop="20261229160500 +0000" channel="TokyoMX1.jp"><title lang="ja">よあそびぐらしっ！ ＃１「今夜は帰ってこないで！」【再】</title><desc lang="ja"/></programme>
+<programme start="20261229160500 +0000" stop="20261229163500 +0000" channel="TokyoMX1.jp"><title lang="ja">真・侍伝 ＹＡＩＢＡ ＃２１「富士山頂でまつ」</title><desc lang="ja">「雷神剣」と「風神剣」ーー古来より天地を揺るがしてきた魔剣が今再び目覚め、真の物語が幕を開けるーー</desc></programme>
 <programme start="20261229163500 +0000" stop="20261229170500 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
 <programme start="20261229170500 +0000" stop="20261229173400 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
 <programme start="20261229173400 +0000" stop="20261229173500 +0000" channel="TokyoMX1.jp"><title lang="ja">フラッシュ天気（初音ミク「マジカルミライ」ｖｅｒ．）</title><desc lang="ja"/></programme>
 <programme start="20261229173500 +0000" stop="20261229180500 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
 <programme start="20261229180500 +0000" stop="20261229183400 +0000" channel="TokyoMX1.jp"><title lang="ja">ＭＸショッピング</title><desc lang="ja"/></programme>
-<programme start="20261229183400 +0000" stop="20261229190000 +0000" channel="TokyoMX1.jp"><title lang="ja">カタマリ　金のカタマリ</title><desc lang="ja">アルコ＆ピース酒井健太とシンガーソングライター・アマイワナが未完成だけど光を放つ“カタマリ”たちとトークを繰り広げる、令和オルタナティブ音楽バラエティ。</desc></programme>
-<programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="TokyoMX1.jp"><title lang="ja">Ｍｕｓｉｃ　Ｂ．Ｂ．Ｊａｐａｎ</title><desc lang="ja"/></programme>
+<programme start="20261229183400 +0000" stop="20261229190000 +0000" channel="TokyoMX1.jp"><title lang="ja">カタマリ 金のカタマリ</title><desc lang="ja">アルコ＆ピース酒井健太とシンガーソングライター・アマイワナが未完成だけど光を放つ“カタマリ”たちとトークを繰り広げる、令和オルタナティブ音楽バラエティ。</desc></programme>
+<programme start="20261229190000 +0000" stop="20261229193000 +0000" channel="TokyoMX1.jp"><title lang="ja">Ｍｕｓｉｃ Ｂ．Ｂ．Ｊａｐａｎ</title><desc lang="ja"/></programme>
 <programme start="20261229193000 +0000" stop="20261229200000 +0000" channel="TokyoMX1.jp"><title lang="ja">うたなびＭＡＸ！！</title><desc lang="ja"/></programme>
 </tv>
